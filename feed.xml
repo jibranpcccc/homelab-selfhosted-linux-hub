@@ -4,10 +4,17 @@
     <title>HomeLab &amp; Self-Hosted Linux Hub</title>
     <link>https://homelab-selfhosted-linux-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 07:23:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:03:36 GMT</lastBuildDate>
     <atom:link href="https://homelab-selfhosted-linux-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: Python Automation Scripts Telegram (Telegram)</title>
+      <link>https://t.me/python_scripts</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-telegram-16-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:03:36 GMT</pubDate>
+      <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: Curated daily automation scripts, network sniffers, and MQTT telemetry listeners.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Python Developers Official Discord (Discord)</title>
       <link>https://discord.gg/python</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-discord-15-2026-12-08</guid>
@@ -173,13 +180,6 @@
       <link>https://www.reddit.com/r/science/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-selfhosted-linux-hub-reddit-20261005-1-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 06:04:19 GMT</pubDate>
-      <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/science Academic Research (Reddit)</title>
-      <link>https://www.reddit.com/r/science/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-selfhosted-linux-hub-reddit-20261005-1-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 06:04:20 GMT</pubDate>
       <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.</description>
     </item>
   </channel>
