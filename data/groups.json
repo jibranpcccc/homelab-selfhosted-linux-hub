@@ -1,5 +1,24 @@
 [
   {
+    "id": "homelab-self-hosted-linux-hub-forum-20",
+    "title": "Rust User Community Forum",
+    "platform": "Forum",
+    "category": "Rust Forum",
+    "memberCount": "70,000+ members",
+    "description": "Official forum for Rust engineers developing embedded crates, network protocols, and high-reliability systems.",
+    "joinUrl": "https://users.rust-lang.org",
+    "tags": [
+      "rust",
+      "embedded",
+      "official",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "homelab-self-hosted-linux-hub-reddit-19",
     "title": "r/rust Embedded & Concurrency Hub",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -736,24 +755,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "homelab-self-hosted-linux-hub-forum-20",
-    "title": "Rust User Community Forum",
-    "platform": "Forum",
-    "category": "Rust Forum",
-    "memberCount": "70,000+ members",
-    "description": "Official forum for Rust engineers developing embedded crates, network protocols, and high-reliability systems.",
-    "joinUrl": "https://users.rust-lang.org",
-    "tags": [
-      "rust",
-      "embedded",
-      "official",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "homelab-self-hosted-linux-hub-discord-21",
