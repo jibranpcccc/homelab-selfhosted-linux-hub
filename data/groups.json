@@ -1,5 +1,24 @@
 [
   {
+    "id": "homelab-self-hosted-linux-hub-reddit-23",
+    "title": "r/cpp Firmware & Real-Time Control",
+    "platform": "Reddit",
+    "category": "C++",
+    "memberCount": "310,000+ members",
+    "description": "Modern C++ (C++20/C++23) for microcontroller firmware, Arduino libraries, and low-latency serial buses.",
+    "joinUrl": "https://www.reddit.com/r/cpp/",
+    "tags": [
+      "cpp",
+      "firmware",
+      "microcontroller",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "homelab-self-hosted-linux-hub-telegram-22",
     "title": "Rust Firmware & Embedded News Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -793,24 +812,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "homelab-self-hosted-linux-hub-reddit-23",
-    "title": "r/cpp Firmware & Real-Time Control",
-    "platform": "Reddit",
-    "category": "C++",
-    "memberCount": "310,000+ members",
-    "description": "Modern C++ (C++20/C++23) for microcontroller firmware, Arduino libraries, and low-latency serial buses.",
-    "joinUrl": "https://www.reddit.com/r/cpp/",
-    "tags": [
-      "cpp",
-      "firmware",
-      "microcontroller",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "homelab-self-hosted-linux-hub-discord-24",
