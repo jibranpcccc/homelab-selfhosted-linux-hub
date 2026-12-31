@@ -4,10 +4,17 @@
     <title>HomeLab &amp; Self-Hosted Linux Hub</title>
     <link>https://homelab-selfhosted-linux-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:40:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:54:39 GMT</lastBuildDate>
     <atom:link href="https://homelab-selfhosted-linux-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: Cloud Native Infrastructure Telegram (Telegram)</title>
+      <link>https://t.me/cloud_native_hub</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-telegram-25-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:54:39 GMT</pubDate>
+      <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: Cloud-native edge deployments, lightweight k3s clusters, and localized metrics monitoring.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Tech Community Discord (Discord)</title>
       <link>https://discord.gg/tech</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-discord-24-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:25:29 GMT</pubDate>
       <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: The premier community for Home Assistant installations, custom dashboards, automations, and integrations.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/science Academic Research (Reddit)</title>
-      <link>https://www.reddit.com/r/science/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-selfhosted-linux-hub-reddit-20261005-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:04:12 GMT</pubDate>
-      <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.</description>
     </item>
   </channel>
 </rss>

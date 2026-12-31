@@ -1,5 +1,24 @@
 [
   {
+    "id": "homelab-self-hosted-linux-hub-telegram-25",
+    "title": "Cloud Native Infrastructure Telegram",
+    "platform": "Telegram",
+    "category": "Infrastructure",
+    "memberCount": "36,000+ members",
+    "description": "Cloud-native edge deployments, lightweight k3s clusters, and localized metrics monitoring.",
+    "joinUrl": "https://t.me/cloud_native_hub",
+    "tags": [
+      "telegram",
+      "cloud-native",
+      "k3s",
+      "edge"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "homelab-self-hosted-linux-hub-discord-24",
     "title": "Tech Community Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -831,24 +850,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "homelab-self-hosted-linux-hub-telegram-25",
-    "title": "Cloud Native Infrastructure Telegram",
-    "platform": "Telegram",
-    "category": "Infrastructure",
-    "memberCount": "36,000+ members",
-    "description": "Cloud-native edge deployments, lightweight k3s clusters, and localized metrics monitoring.",
-    "joinUrl": "https://t.me/cloud_native_hub",
-    "tags": [
-      "telegram",
-      "cloud-native",
-      "k3s",
-      "edge"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "homelab-self-hosted-linux-hub-discord-26",
