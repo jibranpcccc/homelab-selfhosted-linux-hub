@@ -1,5 +1,24 @@
 [
   {
+    "id": "homelab-self-hosted-linux-hub-discord-26",
+    "title": "Devcord IoT & Web Developer Discord",
+    "platform": "Discord",
+    "category": "Devcord",
+    "memberCount": "75,000+ members",
+    "description": "Web interfaces and custom WebSockets dashboards for connected hardware and IoT sensors.",
+    "joinUrl": "https://discord.gg/devcord",
+    "tags": [
+      "devcord",
+      "websockets",
+      "dashboards",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "homelab-self-hosted-linux-hub-telegram-25",
     "title": "Cloud Native Infrastructure Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -850,24 +869,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "homelab-self-hosted-linux-hub-discord-26",
-    "title": "Devcord IoT & Web Developer Discord",
-    "platform": "Discord",
-    "category": "Devcord",
-    "memberCount": "75,000+ members",
-    "description": "Web interfaces and custom WebSockets dashboards for connected hardware and IoT sensors.",
-    "joinUrl": "https://discord.gg/devcord",
-    "tags": [
-      "devcord",
-      "websockets",
-      "dashboards",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "homelab-self-hosted-linux-hub-reddit-27",

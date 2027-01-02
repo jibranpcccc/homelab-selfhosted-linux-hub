@@ -4,10 +4,17 @@
     <title>HomeLab &amp; Self-Hosted Linux Hub</title>
     <link>https://homelab-selfhosted-linux-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:54:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:54:33 GMT</lastBuildDate>
     <atom:link href="https://homelab-selfhosted-linux-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: Devcord IoT &amp; Web Developer Discord (Discord)</title>
+      <link>https://discord.gg/devcord</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-discord-26-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:54:33 GMT</pubDate>
+      <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: Web interfaces and custom WebSockets dashboards for connected hardware and IoT sensors.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Cloud Native Infrastructure Telegram (Telegram)</title>
       <link>https://t.me/cloud_native_hub</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-telegram-25-2026-12-31</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-discord-2-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 06:08:27 GMT</pubDate>
       <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: Real-time support, configuration troubleshooting, Lovelace dashboard showcases, and beta testing.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/homeassistant Open Source Automation (Reddit)</title>
-      <link>https://www.reddit.com/r/homeassistant/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/#homelab-self-hosted-linux-hub-reddit-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 07:25:29 GMT</pubDate>
-      <description>Newly verified community added to HomeLab &amp; Self-Hosted Linux Hub: The premier community for Home Assistant installations, custom dashboards, automations, and integrations.</description>
     </item>
   </channel>
 </rss>
